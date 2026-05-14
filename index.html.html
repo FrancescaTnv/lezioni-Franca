@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pronomi & Piacere — Lezione Italiano L2 · A2–B1</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:15px}
+:root{
+  --navy:#1c2b4a;--green:#0a7c4e;--red:#b83030;--indigo:#3e36a0;
+  --coral:#b84a22;--teal:#0c7060;--amber:#8a5800;
+  --bg:#f7f5f2;--surface:#fff;--border:#ddd9d2;--text:#1a1a18;
+  --muted:#6b6560;--en:#256030;
+  --sans:'DM Sans',sans-serif;--serif:'Lora',serif;
+}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--navy);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.wrap{display:grid;grid-template-columns:210px 1fr;min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--navy);padding:1.4rem 0;flex-shrink:0}
+main{padding:2.5rem 2.2rem 5rem;max-width:820px}
+@media(max-width:720px){
+  .wrap{grid-template-columns:1fr}
+  aside{position:relative;height:auto;padding:.8rem}
+  aside nav{display:flex;flex-wrap:wrap;gap:2px}
+  .gl{display:none}
+  main{padding:1.5rem 1rem 3rem}
+}
+
+.site-title{color:#fff;font-family:var(--serif);font-size:13px;padding:0 1.2rem .9rem;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:.6rem;line-height:1.4}
+.site-title em{display:block;font-style:normal;font-size:10px;color:rgba(255,255,255,.4);margin-top:2px;letter-spacing:.04em}
+.gl{font-size:10px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:rgba(255,255,255,.35);padding:.5rem 1.2rem .2rem}
+aside a{display:block;font-size:12px;color:rgba(255,255,255,.65);padding:.3rem 1.2rem;border-left:3px solid transparent;transition:.12s}
+aside a:hover,aside a.on{color:#fff;background:rgba(255,255,255,.07);border-left-color:#6ecda4;text-decoration:none}
+aside a.sl{color:#f0c860}
+aside a.sl:hover{color:#ffe090}
+aside a.al{color:#9ad4ff}
+aside a.al:hover{color:#c0e8ff}
+
+.page-hd{margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:2px solid var(--border)}
+.page-hd h1{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--navy);margin-bottom:.3rem}
+.page-hd p{color:var(--muted);font-size:13px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:.7rem}
+.bd{font-size:11px;font-weight:500;padding:3px 10px;border-radius:20px}
+.b-n{background:#e6ebf5;color:var(--navy)}.b-g{background:#ddf0e8;color:var(--green)}
+.b-a{background:#fdf0dc;color:var(--amber)}.b-r{background:#fde8e8;color:var(--red)}
+.b-au{background:#d8eeff;color:#1a5080}
+
+section{margin-bottom:3rem;scroll-margin-top:1.5rem}
+.st{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--navy);margin-bottom:.6rem;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.sg{font-family:var(--sans);font-size:10px;font-weight:600;padding:2px 8px;border-radius:4px;letter-spacing:.04em;text-transform:uppercase}
+.sb{background:#dce8f8;color:#1a4a8a}.sg2{background:#d8f0e4;color:var(--green)}
+.si{background:#e8e6fc;color:var(--indigo)}.sc{background:#fce4db;color:var(--coral)}
+.st2{background:#d4ede8;color:var(--teal)}.sa{background:#fdf0dc;color:var(--amber)}
+.sau{background:#d4e8ff;color:#1a508a}
+.ss{font-size:13px;color:var(--muted);margin-bottom:.9rem}
+
+.card-imp{border-radius:10px;border:2px solid var(--indigo);padding:1.25rem 1.4rem;margin-bottom:2.5rem;background:var(--surface)}
+.card-imp .st{color:var(--indigo)}
+.card-p{border-radius:10px;border:2px solid var(--coral);padding:1.25rem 1.4rem;margin-bottom:2.5rem;background:var(--surface)}
+.card-p .st{color:var(--coral)}
+.card-v{border-radius:10px;border:2px solid var(--teal);padding:1.25rem 1.4rem;margin-bottom:2rem;background:var(--surface)}
+.card-au{border-radius:10px;border:2px solid #3a80c0;padding:1.25rem 1.4rem;margin-bottom:2rem;background:var(--surface)}
+.card-au .st{color:#1a508a}
+
+.tw{overflow-x:auto;margin:.7rem 0;border-radius:8px;border:1px solid var(--border)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead tr{background:#f0ede6}
+th{padding:7px 11px;text-align:left;font-weight:600;color:var(--navy);border-bottom:1px solid var(--border);font-size:11px;letter-spacing:.03em;text-transform:uppercase}
+td{padding:7px 11px;border-bottom:1px solid #f0ede8;vertical-align:top;font-size:13px}
+tr:last-child td{border-bottom:none}
+td.h{color:var(--navy);font-weight:600}td.hg{color:var(--green);font-weight:600}
+td.it{font-style:italic}td.en{font-size:11px;color:var(--en)}td.mu{color:var(--muted);font-size:12px}
+tr:hover td{background:#faf8f4}
+
+.ex{background:#f4f1ec;border-radius:8px;padding:9px 13px;margin:5px 0}
+.ex .it{font-style:italic;font-size:14px}.ex .en{font-size:12px;color:var(--en);margin-top:3px}
+.ex .nt{font-size:11px;color:var(--muted);margin-top:3px}
+.ex.ok{border-left:3px solid var(--green)}.ex.ko{border-left:3px solid var(--red)}
+.ex.bo{border-left:3px solid var(--indigo)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:7px 0}
+@media(max-width:560px){.g2{grid-template-columns:1fr}}
+
+.rule{border-radius:8px;padding:9px 13px;margin:8px 0;font-size:13px}
+.rb{background:#e4edf8;color:#1a3a7a}.rg{background:#ddf0e6;color:#0a5a38}
+.ri{background:#e8e6fc;color:var(--indigo)}.rc{background:#fce4db;color:var(--coral)}
+.rt{background:#d4ede8;color:var(--teal)}.ra{background:#fdf0dc;color:var(--amber)}
+.rw{background:#fff3d8;color:#7a4400}
+
+.pr{border-radius:9px;border:1px solid var(--border);padding:10px 13px;margin:7px 0;background:var(--surface)}
+.pr.pi{border:2px solid var(--indigo)}.pr.pc{border:2px solid var(--coral)}
+.pn{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;font-size:11px;font-weight:600;margin-right:7px;flex-shrink:0;vertical-align:middle}
+.pn1{background:var(--navy);color:#fff}.pni{background:var(--indigo);color:#fff}.pnc{background:var(--coral);color:#fff}
+.pb{font-size:13px;color:var(--muted);margin-top:6px;padding-left:30px}
+
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:7px;margin:9px 0}
+.vc{background:#f4f1ec;border-radius:8px;padding:9px 11px}
+.vc .v{font-weight:600;font-size:13px;color:var(--coral)}.vc .m{font-size:11px;color:var(--muted);margin-bottom:4px}
+.vc .e{font-size:12px;font-style:italic;color:var(--text)}.vc .t{font-size:11px;color:var(--en);margin-top:2px}
+
+.tabs{display:flex;gap:5px;margin-bottom:10px;flex-wrap:wrap}
+.tab{font-size:12px;padding:4px 13px;border-radius:20px;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;font-family:var(--sans)}
+.tab.on{background:#e6edf8;color:var(--navy);border-color:#aabcd8;font-weight:600}
+.tc{display:none}.tc.on{display:block}
+
+.sp{display:flex;border-radius:8px;overflow:hidden;border:1px solid var(--border);margin:10px 0;flex-wrap:wrap}
+.spi{flex:1;min-width:70px;padding:7px 6px;text-align:center;font-size:11px}
+.spi:not(:last-child){border-right:1px solid var(--border)}
+.spi .si2{font-weight:600;font-size:12px;color:var(--text)}.spi .se{font-size:10px;color:var(--muted);margin-top:2px}
+.s1{background:#e8f0fb}.s2{background:#e2f0e8}.s3{background:#e8f2ee}.s4{background:#fdf0dc}.s5{background:#fde8dc}.s6{background:#fce8f0}
+
+.act{border-radius:10px;border:1px solid var(--border);background:var(--surface);padding:1.2rem 1.4rem;margin-bottom:1.2rem}
+.ahd{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.an{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;flex-shrink:0}
+.a1{background:#e4edf8;color:#1a3a7a}.a2{background:#d8f0e4;color:var(--green)}
+.a3{background:#fdf0dc;color:var(--amber)}.a4{background:#e8e6fc;color:var(--indigo)}
+.a5{background:#fce4db;color:var(--coral)}.a6{background:#d4ede8;color:var(--teal)}
+.anm{font-weight:600;font-size:14px}.asm{font-size:12px;color:var(--muted);margin-top:1px}
+.ph{border-radius:8px;padding:10px 13px;margin:8px 0;border:1px solid var(--border)}
+.pha{border-left:3px solid #3a80c0}.phb{border-left:3px solid var(--green)}.phc{border-left:3px solid var(--amber)}
+.phl{font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:5px;color:var(--muted)}
+.step{display:flex;gap:8px;margin-bottom:5px;align-items:flex-start;font-size:13px}
+.sd{width:20px;height:20px;border-radius:50%;background:#f0ede8;display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--muted);flex-shrink:0;margin-top:1px}
+.qc{background:#f4f1ec;border-radius:8px;padding:8px 12px;margin:5px 0}
+.qc .q{font-weight:500;font-style:italic;font-size:13px}.qc .hi{font-size:11px;color:var(--muted);margin-top:3px}
+
+.ct{background:#f4f1ec;border-radius:8px;padding:12px 15px;font-style:italic;font-size:14px;line-height:2;margin:8px 0}
+.bl{display:inline-block;border-bottom:2px solid #3a80c0;min-width:46px;margin:0 2px;color:#3a80c0;font-weight:500;font-style:normal;text-align:center}
+#solt{display:none}#solt.show{display:table}
+.sb2{font-size:12px;background:none;border:none;color:#3a80c0;cursor:pointer;text-decoration:underline;margin-top:7px;font-family:var(--sans)}
+
+.ae{border-radius:9px;border:1px solid #c0d8f0;background:#f0f7ff;padding:12px 15px;margin-bottom:12px}
+.ae h4{font-size:13px;font-weight:600;color:#1a508a;margin-bottom:3px}
+.ae .mt{font-size:11px;color:#4a7090;margin-bottom:7px}
+.ae p{font-size:13px;font-weight:500;color:var(--text);margin-bottom:4px}
+.ae ol{margin-left:18px;font-size:13px;color:var(--text);line-height:1.8}
+.ae .hi{font-size:11px;color:var(--muted);font-style:italic;margin-top:3px}
+.ob{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:5px 13px;border-radius:20px;background:#1a508a;color:#fff;text-decoration:none;margin-top:6px;transition:.15s}
+.ob:hover{background:#0f3a66;text-decoration:none;color:#fff}
+.ob::before{content:"▶";font-size:9px}
+
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}
+.chip{font-size:11px;padding:3px 10px;border-radius:20px;text-decoration:none;display:inline-block}
+.chip:hover{text-decoration:none;filter:brightness(.95)}
+.ch1{background:#e4edf8;color:#1a3a7a}.ch2{background:#d8f0e4;color:var(--green)}
+.ch3{background:#fdf0dc;color:var(--amber)}.ch4{background:#d4ede8;color:var(--teal)}
+.ch5{background:#e8e6fc;color:var(--indigo)}
+
+.sep{height:1px;background:var(--border);margin:12px 0}
+.mini{font-size:11px;background:#f0ede8;border-radius:4px;padding:2px 7px;color:var(--muted)}
+.fairy{font-style:italic;background:#f4f1ec;border-radius:8px;padding:11px 14px;border-left:3px solid var(--teal);margin:8px 0;font-size:14px;line-height:1.8}
+.fairy .en{font-style:normal;font-size:12px;color:var(--en);margin-top:5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<aside>
+<div class="site-title">Pronomi &amp; Piacere<em>Italiano L2 · A2–B1 · 1:1</em></div>
+<nav>
+<div class="gl">Grammatica</div>
+<a href="#dir">A. Pronomi diretti</a>
+<a href="#ind">B. Pronomi indiretti</a>
+<a href="#pos" class="sl">★ C. Posizione</a>
+<a href="#piac" class="sl">★ D. Verbi come piacere</a>
+<a href="#volt">E. Una volta — frequenza</a>
+<a href="#volt2">F. Una volta — passato</a>
+<a href="#less">G. Lessico</a>
+<div class="gl" style="margin-top:.5rem">Audio</div>
+<a href="#audio" class="al">🎧 Esercizi audio</a>
+<div class="gl" style="margin-top:.5rem">Attività</div>
+<a href="#a1">1. Noticing</a>
+<a href="#a2">2. Cloze + scrittura</a>
+<a href="#a3">3. Caccia all'errore</a>
+<a href="#a4">4. Monologo</a>
+<a href="#a5">5. Digitale + compito</a>
+<a href="#a6" class="sl">★ Prima e adesso</a>
+<div class="gl" style="margin-top:.5rem">Risorse</div>
+<a href="#res">Link &amp; esercizi</a>
+</nav>
+</aside>
+
+<main>
+<div class="page-hd">
+<h1>Pronomi personali &amp; <em>piacere</em></h1>
+<p>Lezione individuale 1:1 · Italiano L2/LS · con esercizi audio autentici</p>
+<div class="badges">
+<span class="bd b-n">A2–B1</span><span class="bd b-a">~100 min · 1:1</span>
+<span class="bd b-g">prevalentemente orale</span>
+<span class="bd b-au">🎧 audio autentici</span>
+<span class="bd b-r">5+1 attività</span>
+</div>
+</div>
+
+<!-- A. DIRETTI -->
+<section id="dir">
+<div class="st"><span class="sg sb">A</span>Pronomi diretti <span style="font-size:13px;font-weight:400;color:var(--muted)">— chi? / che cosa?</span></div>
+<p class="ss">Replace the direct object (no preposition). The past participle <strong>agrees</strong> with 3rd-person direct pronouns.</p>
+<div class="tw"><table>
+<thead><tr><th>Persona</th><th>Debole</th><th>Forte</th><th>Esempio</th><th>English</th></tr></thead>
+<tbody>
+<tr><td>io</td><td class="h">mi</td><td>me</td><td class="it">Mi chiama ogni sera.</td><td class="en">She calls me every evening.</td></tr>
+<tr><td>tu</td><td class="h">ti</td><td>te</td><td class="it">Ti vedo domani!</td><td class="en">I'll see you tomorrow!</td></tr>
+<tr><td>lui</td><td class="h">lo</td><td>lui</td><td class="it">Lo conosco da anni.</td><td class="en">I've known him for years.</td></tr>
+<tr><td>lei</td><td class="h">la</td><td>lei</td><td class="it">La saluto sempre.</td><td class="en">I always greet her.</td></tr>
+<tr><td>noi</td><td class="h">ci</td><td>noi</td><td class="it">Ci aspettano fuori.</td><td class="en">They're waiting for us outside.</td></tr>
+<tr><td>voi</td><td class="h">vi</td><td>voi</td><td class="it">Vi ringrazio tanto.</td><td class="en">I thank you very much.</td></tr>
+<tr><td>loro (m/misto)</td><td class="h">li</td><td>loro</td><td class="it">Li ho incontrati ieri.</td><td class="en">I ran into them yesterday.</td></tr>
+<tr><td>loro (f)</td><td class="h">le</td><td>loro</td><td class="it">Le ho viste al mercato.</td><td class="en">I saw them (f) at the market.</td></tr>
+</tbody></table></div>
+<div class="rule rb"><strong>Passato prossimo + diretto:</strong> il participio si accorda con <em>lo, la, li, le</em>.<br>
+<em>Ho comprato la pizza → <strong>L'ho comprata.</strong> &nbsp;·&nbsp; Ho visto i film → <strong>Li ho visti.</strong> &nbsp;·&nbsp; Ho chiamato le ragazze → <strong>Le ho chiamate.</strong></em></div>
+</section>
+
+<!-- B. INDIRETTI -->
+<section id="ind">
+<div class="st"><span class="sg sg2">B</span>Pronomi indiretti <span style="font-size:13px;font-weight:400;color:var(--muted)">— a chi?</span></div>
+<p class="ss">Replace the indirect object (preposition <em>a</em> + noun). The past participle <strong>never agrees</strong> with indirect pronouns.</p>
+<div class="tw"><table>
+<thead><tr><th>Persona</th><th>Debole</th><th>Forte</th><th>Esempio</th><th>English</th></tr></thead>
+<tbody>
+<tr><td>io</td><td class="hg">mi</td><td>a me</td><td class="it">Mi ha scritto un messaggio.</td><td class="en">He wrote me a message.</td></tr>
+<tr><td>tu</td><td class="hg">ti</td><td>a te</td><td class="it">Ti telefono stasera.</td><td class="en">I'll call you tonight.</td></tr>
+<tr><td>lui</td><td class="hg">gli</td><td>a lui</td><td class="it">Gli ho mandato un regalo.</td><td class="en">I sent him a gift.</td></tr>
+<tr><td>lei</td><td class="hg">le</td><td>a lei</td><td class="it">Le rispondo subito.</td><td class="en">I'll reply to her right away.</td></tr>
+<tr><td>noi</td><td class="hg">ci</td><td>a noi</td><td class="it">Ci ha portato i dolci.</td><td class="en">She brought us sweets.</td></tr>
+<tr><td>voi</td><td class="hg">vi</td><td>a voi</td><td class="it">Vi dico la verità.</td><td class="en">I'll tell you the truth.</td></tr>
+<tr><td>loro</td><td class="hg">gli</td><td>a loro</td><td class="it">Gli ho consigliato un posto.</td><td class="en">I recommended them a place.</td></tr>
+</tbody></table></div>
+<div class="rule rw"><strong>Passato prossimo + indiretto:</strong> il participio <strong>non cambia mai</strong>, anche se la persona è femminile o plurale.<br>
+<em>Le ho telefonato ✓ &nbsp;·&nbsp; Gli ho scritto ✓ &nbsp;·&nbsp; <s>Le ho telefonata</s> ✗</em></div>
+<div class="rule rg"><strong>Trucco del detective:</strong> &nbsp;<em>Chi? / Cosa?</em> → diretto &nbsp;·&nbsp; <em>A chi?</em> → indiretto<br>
+<span style="font-size:12px">"Ho telefonato <em>a chi?</em> → a Marta → <strong>le</strong> ho telefonato"</span></div>
+</section>
+
+<!-- C. POSIZIONE ★ -->
+<div class="card-imp" id="pos">
+<div class="st"><span class="sg si">★ C</span>Posizione dei pronomi nella frase</div>
+<p class="ss">Four rules — the verb structure determines where the pronoun goes.</p>
+
+<div class="pr">
+<span class="pn pn1">1</span><strong>Prima del verbo coniugato</strong>
+<div class="pb">With any conjugated verb, the weak pronoun always goes <strong>before</strong> it.
+<div class="g2" style="margin-top:6px">
+<div class="ex ok"><div class="it"><strong>Mi</strong> telefona domani.</div><div class="en">He calls me tomorrow.</div></div>
+<div class="ex ok"><div class="it"><strong>Le</strong> ho detto la verità.</div><div class="en">I told her the truth.</div></div>
+</div></div></div>
+
+<div class="pr">
+<span class="pn pn1">2</span><strong>Attaccato all'infinito</strong>
+<div class="pb">The pronoun attaches to the infinitive (which drops the final <em>-e</em>).
+<div class="g2" style="margin-top:6px">
+<div class="ex ok"><div class="it">Voglio parlar<strong>ti</strong>.</div><div class="en">I want to talk to you.</div></div>
+<div class="ex ok"><div class="it">È bello veder<strong>li</strong>.</div><div class="en">It's great to see them.</div></div>
+</div></div></div>
+
+<div class="pr pi">
+<span class="pn pni">3</span><strong style="color:var(--indigo)">Con i verbi modali: prima O dopo — entrambe corrette</strong>
+<div class="pb">With <em>dovere, potere, volere</em> + infinitive, the pronoun can go before the modal or after the infinitive. Both are equally correct.
+<div class="g2" style="margin-top:6px">
+<div class="ex bo"><div style="font-size:10px;color:var(--muted);margin-bottom:3px">OPZIONE A — prima</div><div class="it"><strong>Le</strong> devo scrivere.</div><div class="en">I have to write to her.</div></div>
+<div class="ex bo"><div style="font-size:10px;color:var(--muted);margin-bottom:3px">OPZIONE B — dopo</div><div class="it">Devo scriver<strong>le</strong>.</div><div class="en">I have to write to her.</div></div>
+</div>
+<div class="g2">
+<div class="ex bo"><div class="it"><strong>Ti</strong> posso aiutare?</div><div class="en">Can I help you?</div></div>
+<div class="ex bo"><div class="it">Posso aiutar<strong>ti</strong>?</div><div class="en">Can I help you?</div></div>
+</div></div></div>
+
+<div class="pr pc">
+<span class="pn pnc">4</span><strong style="color:var(--coral)">Al passato prossimo: il participio NON cambia mai con i pronomi indiretti</strong>
+<div class="pb">With indirect pronouns, the past participle is always invariable — even if the person is female or plural.
+<div class="g2" style="margin-top:6px">
+<div class="ex ok"><div style="font-size:10px;color:var(--muted);margin-bottom:2px">INDIRETTO — nessun accordo</div><div class="it"><strong>Le</strong> ho parlato.</div><div class="en">I spoke to her.</div><div class="nt">not <s>le ho parlata</s> — never</div></div>
+<div class="ex ok"><div style="font-size:10px;color:var(--muted);margin-bottom:2px">DIRETTO — accordo obbligatorio</div><div class="it"><strong>L'</strong>ho chiamat<strong>a</strong>.</div><div class="en">I called her. (direct — agrees with la)</div></div>
+</div></div></div>
+</div>
+
+<!-- D. PIACERE ★ -->
+<div class="card-p" id="piac">
+<div class="st"><span class="sg sc">★ D</span>Il verbo <em>piacere</em> e i verbi che funzionano allo stesso modo</div>
+<p class="ss">What is liked/needed/missed is the <strong>grammatical subject</strong>. The person uses an <strong>indirect pronoun</strong>. All these verbs take <strong>ESSERE</strong> as auxiliary.</p>
+<div class="g2">
+<div class="ex"><div style="font-size:11px;color:var(--muted);margin-bottom:3px">Struttura base</div>
+<div class="it">(A me) <strong>mi piace</strong> il caffè.<br>(A me) <strong>mi piacciono</strong> i libri.</div>
+<div class="en">I like coffee. / I like books.</div></div>
+<div class="ex"><div style="font-size:11px;color:var(--muted);margin-bottom:3px">Il verbo segue il soggetto</div>
+<div class="it">Mi <strong>piace</strong> la musica. (sing.)<br>Mi <strong>piacciono</strong> le canzoni. (pl.)<br>Mi <strong>piace</strong> ballare. (infinito)</div></div>
+</div>
+
+<div class="tabs" style="margin-top:12px">
+<button class="tab on" onclick="sw(this,'pre')">Presente</button>
+<button class="tab" onclick="sw(this,'pas')">Passato prossimo</button>
+<button class="tab" onclick="sw(this,'neg')">Negazione &amp; enfasi</button>
+</div>
+<div id="pre" class="tc on">
+<div class="tw"><table>
+<thead><tr><th>Pronome</th><th>+ sogg. sing.</th><th>+ sogg. plur. / infinito</th></tr></thead>
+<tbody>
+<tr><td class="hg">mi</td><td class="it">Mi piace il gelato. <span class="en">I like ice cream.</span></td><td class="it">Mi piacciono le paste. <span class="en">I like pastries.</span></td></tr>
+<tr><td class="hg">ti</td><td class="it">Ti piace la pizza? <span class="en">Do you like pizza?</span></td><td class="it">Ti piacciono i funghi? <span class="en">Do you like mushrooms?</span></td></tr>
+<tr><td class="hg">gli</td><td class="it">Gli piace viaggiare. <span class="en">He likes to travel.</span></td><td class="it">Gli piacciono i film. <span class="en">He likes films.</span></td></tr>
+<tr><td class="hg">le</td><td class="it">Le piace leggere. <span class="en">She likes reading.</span></td><td class="it">Le piacciono le rose. <span class="en">She likes roses.</span></td></tr>
+<tr><td class="hg">ci</td><td class="it">Ci piace il mare. <span class="en">We like the sea.</span></td><td class="it">Ci piacciono i viaggi. <span class="en">We like travelling.</span></td></tr>
+</tbody></table></div>
+</div>
+<div id="pas" class="tc">
+<div class="rule rc" style="margin-bottom:8px"><strong>Ausiliare: ESSERE</strong> · Participio: <em>piaciuto / piaciuta / piaciuti / piaciute</em><br>
+Il participio si accorda con il <strong>soggetto</strong> (ciò che piace), non con la persona.<br>
+<em>Mi è piaciut<strong>o</strong> il film (m) · Mi è piaciut<strong>a</strong> la cena (f) · Mi sono piaciut<strong>i</strong> i libri · Mi sono piaciut<strong>e</strong> le canzoni</em></div>
+<div class="tw"><table>
+<thead><tr><th>Pronome</th><th>+ sogg. m. sing.</th><th>+ sogg. f. sing.</th><th>+ sogg. plur.</th></tr></thead>
+<tbody>
+<tr><td class="hg">mi</td><td class="it">Mi è piaciuto il concerto.</td><td class="it">Mi è piaciuta la torta.</td><td class="it">Mi sono piaciuti i piatti.</td></tr>
+<tr><td class="hg">ti</td><td class="it">Ti è piaciuto il film?</td><td class="it">Ti è piaciuta la cena?</td><td class="it">Ti sono piaciute le canzoni?</td></tr>
+<tr><td class="hg">gli/le</td><td class="it">Gli è piaciuto il vino.</td><td class="it">Le è piaciuta la mostra.</td><td class="it">Gli sono piaciuti i musei.</td></tr>
+<tr><td class="hg">ci</td><td class="it">Ci è piaciuto il posto.</td><td class="it">Ci è piaciuta la gita.</td><td class="it">Ci sono piaciute le escursioni.</td></tr>
+</tbody></table></div>
+</div>
+<div id="neg" class="tc">
+<div class="ex"><div class="it">Non mi piace <strong>affatto</strong> il rumore.</div><div class="en">I don't like noise at all.</div></div>
+<div class="ex"><div class="it">Non mi è piaciuto <strong>per niente</strong> quel film.</div><div class="en">I didn't like that film at all.</div></div>
+<div class="ex"><div class="it">Quel sapore non gli piace <strong>mica</strong>. <span style="font-size:11px;color:var(--muted)">(colloquiale)</span></div><div class="en">He really doesn't like that taste.</div></div>
+<div class="ex"><div class="it"><strong>A me</strong> piace tantissimo, ma <strong>a lui</strong> non piace per niente.</div><div class="en">I love it, but he doesn't like it at all. (use strong forms for contrast)</div></div>
+<div class="ex"><div class="it">— Non mi piace la pasta. — <strong>Neanch'a me!</strong> / <strong>A me invece sì!</strong></div><div class="en">— I don't like pasta. — Neither do I! / I do, though!</div></div>
+</div>
+
+<div class="sep"></div>
+<h3 style="font-size:14px;font-weight:600;color:var(--coral);margin-bottom:8px">Verbi che si costruiscono come <em>piacere</em></h3>
+<div class="vg">
+<div class="vc"><div class="v">mancare</div><div class="m">to miss / to lack</div><div class="e">Mi manchi tanto.</div><div class="t">I miss you so much.</div><div class="e">Mi mancano i miei amici.</div><div class="t">I miss my friends.</div><div class="e">Mi sei mancato.</div><div class="t">I missed you.</div></div>
+<div class="vc"><div class="v">servire</div><div class="m">to need</div><div class="e">Mi serve un passaggio.</div><div class="t">I need a ride.</div><div class="e">Ti servono due ore?</div><div class="t">Do you need two hours?</div><div class="e">Ti è servito?</div><div class="t">Was this helpful?</div></div>
+<div class="vc"><div class="v">bastare</div><div class="m">to be enough</div><div class="e">Mi basta un caffè.</div><div class="t">A coffee is enough for me.</div><div class="e">Non ci sono bastati i soldi.</div><div class="t">We didn't have enough money.</div></div>
+<div class="vc"><div class="v">sembrare</div><div class="m">to seem</div><div class="e">Mi sembra strano.</div><div class="t">It seems strange to me.</div><div class="e">Gli è sembrata una buona idea.</div><div class="t">It seemed like a good idea to him.</div></div>
+<div class="vc"><div class="v">interessare</div><div class="m">to interest</div><div class="e">Mi interessa la storia.</div><div class="t">History interests me.</div><div class="e">Non le interessa per niente.</div><div class="t">She's not interested at all.</div></div>
+<div class="vc"><div class="v">dispiacere</div><div class="m">to be sorry</div><div class="e">Mi dispiace molto!</div><div class="t">I'm really sorry!</div><div class="e">Gli è dispiaciuto non venire.</div><div class="t">He was sorry he couldn't come.</div></div>
+<div class="vc"><div class="v">restare / rimanere</div><div class="m">to have left (qty)</div><div class="e">Mi restano 10 minuti.</div><div class="t">I have 10 minutes left.</div><div class="e">Non ci è rimasto niente.</div><div class="t">Nothing was left for us.</div></div>
+<div class="vc"><div class="v">fare piacere</div><div class="m">to be glad</div><div class="e">Mi fa piacere vederti!</div><div class="t">I'm glad to see you!</div><div class="e">Mi ha fatto molto piacere.</div><div class="t">It was a real pleasure.</div></div>
+</div>
+<div class="rule rc"><strong>Schema unico:</strong> Pronome indiretto + verbo (3ª sing./plur.) + soggetto<br>
+<em>Mi mancano i miei amici. · Le serviva un documento. · Ci sono bastati due giorni. · Gli è sembrata ottima.</em></div>
+</div>
+
+<!-- E. VOLTA — FREQUENZA -->
+<section id="volt">
+<div class="st"><span class="sg st2">E</span><em>Una volta</em> e le espressioni di frequenza</div>
+<p class="ss"><em>Volta</em> = "time" as an occurrence — not clock time. English: <em>time, occasion, instance</em>.</p>
+<div class="sp">
+<div class="spi s1"><div class="si2">mai</div><div class="se">never</div></div>
+<div class="spi s2"><div class="si2">raramente</div><div class="se">rarely</div></div>
+<div class="spi s3"><div class="si2">a volte / ogni tanto / qualche volta</div><div class="se">sometimes</div></div>
+<div class="spi s4"><div class="si2">spesso</div><div class="se">often</div></div>
+<div class="spi s5"><div class="si2">di solito</div><div class="se">usually</div></div>
+<div class="spi s6"><div class="si2">sempre</div><div class="se">always</div></div>
+</div>
+<div class="tw"><table>
+<thead><tr><th>Espressione</th><th>English</th><th>Esempio</th></tr></thead>
+<tbody>
+<tr><td class="h">una volta</td><td class="en">once / one time</td><td class="it">L'ho assaggiata una volta sola. <span class="en">I tried it just once.</span></td></tr>
+<tr><td class="h">due / tre volte</td><td class="en">twice / three times</td><td class="it">Ci sono andato due volte. <span class="en">I went there twice.</span></td></tr>
+<tr><td class="h">una volta a settimana</td><td class="en">once a week</td><td class="it">La chiamo una volta a settimana.</td></tr>
+<tr><td class="h">a volte</td><td class="en">sometimes</td><td class="it">A volte mi manca la mia città. <span class="en">Sometimes I miss my city.</span></td></tr>
+<tr><td class="h">ogni volta (che)</td><td class="en">every time (that)</td><td class="it">Ogni volta che lo vedo, mi fa piacere. <span class="en">Every time I see him it makes me happy.</span></td></tr>
+<tr><td class="h">ogni tanto</td><td class="en">every now and then</td><td class="it">Ogni tanto ci mandiamo un messaggio. <span class="en">We text each other every now and then.</span></td></tr>
+<tr><td class="h">tante volte</td><td class="en">many times</td><td class="it">Ti ho detto tante volte di chiamarmi! <span class="en">I've told you many times to call me!</span></td></tr>
+<tr><td class="h">la prima / ultima volta</td><td class="en">the first / last time</td><td class="it">La prima volta che l'ho assaggiato, non mi è piaciuto. <span class="en">The first time I tasted it, I didn't like it.</span></td></tr>
+<tr><td class="h">una volta tanto</td><td class="en">for once</td><td class="it">Una volta tanto, lasciami scegliere! <span class="en">For once, let me choose!</span></td></tr>
+<tr><td class="h">ancora una volta</td><td class="en">once more / yet again</td><td class="it">Ancora una volta non mi ha risposto. <span class="en">Once again she didn't reply to me.</span></td></tr>
+</tbody></table></div>
+</section>
+
+<!-- F. VOLTA = PASSATO -->
+<div class="card-v" id="volt2">
+<div class="st"><span class="sg st2">★ F</span><em>Una volta</em> = "nel passato / back then"</div>
+<p class="ss">The same words, a completely different meaning. <strong>The verb tense is your only guide.</strong></p>
+<div class="g2">
+<div class="ex" style="border-left:3px solid var(--indigo)">
+<div style="font-size:10px;font-weight:600;color:var(--indigo);margin-bottom:4px">SIGNIFICATO 1 — un'occorrenza</div>
+<div class="it">L'ho visto <strong>una volta</strong> sola.</div><div class="en">I saw it just once. (one specific time)</div>
+<div class="nt">→ passato prossimo · conta un'occorrenza</div>
+</div>
+<div class="ex" style="border-left:3px solid var(--teal)">
+<div style="font-size:10px;font-weight:600;color:var(--teal);margin-bottom:4px">SIGNIFICATO 2 — nel passato</div>
+<div class="it"><strong>Una volta</strong> ci andavo spesso.</div><div class="en">I used to go there often.</div>
+<div class="nt">→ imperfetto · abitudine o stato passato</div>
+</div>
+</div>
+<div class="rule rt"><strong>Guida:</strong> &nbsp;<em>una volta</em> + <strong>passato prossimo</strong> = one specific time &nbsp;·&nbsp; <em>una volta</em> + <strong>imperfetto</strong> = in the past, used to</div>
+<div class="sep"></div>
+<div class="tw"><table>
+<thead><tr><th>Espressione</th><th>English</th><th>Tempo</th><th>Esempio</th></tr></thead>
+<tbody>
+<tr><td class="h">una volta</td><td class="en">once / back then</td><td class="mu">imperfetto</td><td class="it">Una volta la gente leggeva di più. <span class="en">Back then people read more.</span></td></tr>
+<tr><td class="h">un tempo</td><td class="en">in former times</td><td class="mu">imperfetto</td><td class="it">Un tempo questo era un campo. <span class="en">This used to be a field.</span></td></tr>
+<tr><td class="h">ai miei tempi</td><td class="en">in my day</td><td class="mu">imperfetto</td><td class="it">Ai miei tempi non si usava così. <span class="en">In my day it wasn't done that way.</span></td></tr>
+<tr><td class="h">da bambino/a</td><td class="en">as a child</td><td class="mu">imperfetto</td><td class="it">Da bambina mi piaceva disegnare. <span class="en">As a child I loved drawing.</span></td></tr>
+<tr><td class="h">quando ero piccolo/a</td><td class="en">when I was little</td><td class="mu">imperfetto</td><td class="it">Quando ero piccolo gli piacevano i cartoni. <span class="en">When he was little he liked cartoons.</span></td></tr>
+<tr><td class="h">allora</td><td class="en">at that time / back then</td><td class="mu">imperfetto</td><td class="it">Allora non sapevamo ancora niente. <span class="en">At that time we didn't know anything yet.</span></td></tr>
+</tbody></table></div>
+<div class="sep"></div>
+<h3 style="font-size:13px;margin-bottom:8px">C'era una volta</h3>
+<div class="fairy">"<strong>C'era una volta</strong> un re che viveva in un grande castello. Non <strong>gli</strong> piaceva uscire — <strong>gli</strong> bastava stare nelle sue stanze. <strong>Gli</strong> mancava soltanto una cosa…"
+<div class="en">Once upon a time there was a king who lived in a great castle. He didn't like going out — staying in his rooms was enough. There was only one thing he missed… · Note: fairy tales use almost only the imperfetto — it's the tense of background narrative and habitual states.</div>
+</div>
+<div class="sep"></div>
+<h3 style="font-size:13px;margin-bottom:7px">Errore comune</h3>
+<div class="g2">
+<div class="ex ko"><div class="it">✗ Una volta <strong>ho mangiato</strong> la pasta ogni giorno.</div><div class="en">"Every day" signals habit → needs imperfetto.</div></div>
+<div class="ex ok"><div class="it">✓ Una volta <strong>mangiavo</strong> la pasta ogni giorno.</div><div class="en">I used to eat pasta every day.</div></div>
+</div>
+<div class="g2">
+<div class="ex ok"><div class="it">✓ Una volta <strong>ho mangiato</strong> la pizza con l'ananas.</div><div class="en">Once I ate pineapple pizza. (one-off event)</div></div>
+<div class="ex ok"><div class="it">✓ Da bambina <strong>mi piaceva</strong> tantissimo.</div><div class="en">As a child I loved it. (habit/state)</div></div>
+</div>
+</div>
+
+<!-- G. LESSICO -->
+<section id="less">
+<div class="st"><span class="sg sa">G</span>Lessico &amp; collocazioni</div>
+<div class="g2">
+<div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:5px">Gradi di intensità</div>
+<div style="font-size:13px;line-height:2">
+Mi piace <strong>da morire</strong> — I absolutely love it<br>
+Mi piace <strong>tantissimo</strong> — I love it very much<br>
+Mi piace <strong>abbastanza</strong> — I quite like it<br>
+Non mi piace <strong>per niente / affatto</strong> — I don't like it at all<br>
+<strong>Neanch'a me</strong> — Neither do I<br>
+<strong>A me invece sì/no</strong> — I do/don't, though
+</div>
+</div>
+<div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:5px">Connettivi del parlato</div>
+<div style="font-size:13px;line-height:2">
+<strong>A dire la verità…</strong> — To be honest…<br>
+<strong>In realtà…</strong> — Actually…<br>
+<strong>Guarda, a me…</strong> — Look, personally…<br>
+<strong>Devo ammettere che…</strong> — I have to admit…<br>
+<strong>A me invece…</strong> — I, on the other hand…<br>
+<strong>Ci penserei…</strong> — I'd think about it…
+</div>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:8px">
+<span class="mini">il sapore</span><span class="mini">l'atmosfera</span><span class="mini">il ritmo</span><span class="mini">la compagnia</span><span class="mini">la semplicità</span><span class="mini">la sincerità</span><span class="mini">il calore umano</span><span class="mini">la tranquillità</span><span class="mini">l'ironia</span><span class="mini">la vivacità</span><span class="mini">il modo di fare</span><span class="mini">la leggerezza</span>
+</div>
+</section>
+
+<!-- 🎧 AUDIO -->
+<div class="card-au" id="audio">
+<div class="st"><span class="sg sau">🎧 Audio</span>Esercizi con audio autentico</div>
+<p class="ss" style="margin-bottom:1rem">Dialoghi e tracce reali — non spiegazioni — da usare come base per le attività di ascolto. La docente apre il link e fa ascoltare allo studente. Ogni traccia ha compiti specifici che attivano le strutture della lezione.</p>
+
+<div class="ae">
+<h4>🔊 Messaggi tra amiche — A2 · ~3 min</h4>
+<div class="mt">Loescher · Italiano per stranieri · dialogo autentico tra due amiche che si scambiano messaggi vocali</div>
+<p>Compiti:</p>
+<ol>
+<li>Prima ascolto: quante volte senti un pronome? Diretto o indiretto?</li>
+<li>Secondo ascolto: trova almeno 2 verbi come <em>piacere</em>. Qual è il soggetto grammaticale?</li>
+<li>Dopo: lo studente riassume oralmente usando <em>le, gli, mi, piaceva, serviva</em>.</li>
+</ol>
+<div class="hi">Target: pronomi indiretti in contesto quotidiano · piacere e mancare</div>
+<a class="ob" href="https://italianoperstranieri.loescher.it/materiale-didattico/indice" target="_blank">Apri Loescher — Comprensione orale A2</a>
+<span style="font-size:11px;color:var(--muted);margin-left:6px">→ cerca "Messaggi tra amiche"</span>
+</div>
+
+<div class="ae">
+<h4>🔊 Una giornata NO — B1 · ~4 min</h4>
+<div class="mt">Loescher · qualcuno racconta una brutta giornata · dialogo naturale</div>
+<p>Compiti:</p>
+<ol>
+<li>Ascolta e prendi nota di cosa è andato storto. Rispondi usando i verbi della lezione: <em>non gli è bastato, le è sembrato strano, non gli è piaciuto…</em></li>
+<li>Ricostruisci oralmente la giornata. Poi: "Ti è mai capitata una giornata simile?"</li>
+<li>Bonus: quante volte senti <em>una volta</em> o espressioni di frequenza?</li>
+</ol>
+<div class="hi">Target: piacere e verbi simili al passato prossimo · una volta nel racconto</div>
+<a class="ob" href="https://italianoperstranieri.loescher.it/news/attivita-di-comprensione-orale-una-giornata-no-1--33619" target="_blank">Apri su Loescher</a>
+</div>
+
+<div class="ae">
+<h4>🔊 Che brutta sorpresa! — B1 · ~4 min</h4>
+<div class="mt">Loescher · dialogo tra due persone · include esercizio vero/falso con soluzioni scaricabili</div>
+<p>Compiti:</p>
+<ol>
+<li>Fai l'esercizio vero/falso sulla pagina Loescher.</li>
+<li>Riscrivi 3 frasi del dialogo sostituendo i nomi con pronomi diretti o indiretti. Leggile ad alta voce.</li>
+<li>"Hai mai avuto una brutta sorpresa? Come ti è sembrata la situazione?"</li>
+</ol>
+<div class="hi">Target: pronomi in contesto reale · piacere e sembrare al passato</div>
+<a class="ob" href="https://italianoperstranieri.loescher.it/news/attivita-di-comprensione-orale-che-figuraccia--34340" target="_blank">Apri su Loescher</a>
+</div>
+
+<div class="ae">
+<h4>🔊 Comprensione orale A2 — tracce con dialoghi graduati</h4>
+<div class="mt">Loescher IDA · tracce audio con dialoghi tra studenti e professoressa · include esercizi</div>
+<p>Compiti:</p>
+<ol>
+<li>Primo ascolto globale: di cosa si parla?</li>
+<li>Secondo ascolto mirato: identifica ogni pronome sentito e classificalo.</li>
+<li>Dopo: lo studente riscrive la parte del dialogo più interessante usando <em>piacere</em> e almeno due pronomi.</li>
+</ol>
+<div class="hi">Target: comprensione orale + riflessione grammaticale guidata</div>
+<a class="ob" href="https://ida.loescher.it/news/comprensione-orale-livello-a2-32918" target="_blank">Apri Loescher IDA A2</a>
+</div>
+
+<div class="ae">
+<h4>🔊 Ascolti con player diretto — A2 / B1</h4>
+<div class="mt">italianoinlinea.com · player audio sulla pagina · quiz di comprensione automatico · gratuito senza registrazione</div>
+<p>Come usarlo:</p>
+<ol>
+<li>Lo studente sceglie il livello A2 o B1, ascolta e fa il quiz online.</li>
+<li>Dopo: identifica nel dialogo tutti i pronomi e classifica: diretto o indiretto?</li>
+<li>Bonus: riscrivere il brano al passato — come cambia il participio con i pronomi diretti?</li>
+</ol>
+<div class="hi">Player integrato, feedback immediato — ideale per consolidamento veloce</div>
+<a class="ob" href="https://italianoinlinea.com/prove-di-comprensione-di-ascolto/" target="_blank">Apri italianoinlinea.com</a>
+</div>
+
+<div class="ae">
+<h4>🔊 10 ascolti brevi con quiz automatico — A1–B2</h4>
+<div class="mt">lingua.com · tracce da 1–2 min · quiz a scelta multipla · nessuna registrazione</div>
+<p>Come usarlo:</p>
+<ol>
+<li>Lo studente ascolta e risponde al quiz — la docente osserva senza aiutare.</li>
+<li>Dopo: per ogni frase del brano con un pronome, lo studente dice ad alta voce: diretto o indiretto? Perché?</li>
+</ol>
+<div class="hi">Veloce e autosufficiente — ideale per apertura o chiusura della lezione</div>
+<a class="ob" href="https://lingua.com/it/italiano/ascolto/" target="_blank">Apri lingua.com</a>
+</div>
+
+<div class="ae">
+<h4>🔊 Dialoghi autentici con trascrizione — vari livelli</h4>
+<div class="mt">oneworlditaliano.com · sezione ascolto · dialoghi reali con testo · A1–B2</div>
+<p>Come usarlo:</p>
+<ol>
+<li>Primo ascolto senza trascrizione: contesto generale.</li>
+<li>Secondo ascolto: nota ogni pronome. Fermati e classifica.</li>
+<li>Con trascrizione: sottolinea tutti i pronomi e verifica la classificazione ad orecchio.</li>
+</ol>
+<div class="hi">Ascolto differito — ascolta prima, verifica con il testo scritto dopo</div>
+<a class="ob" href="https://oneworlditaliano.com/ascolto-italiano/" target="_blank">Apri One World Italiano</a>
+</div>
+
+</div>
+
+<!-- LE ATTIVITÀ -->
+<h2 style="font-family:var(--serif);font-size:20px;color:var(--navy);margin:2.5rem 0 1rem">Le attività — formato 1:1</h2>
+
+<!-- A1 -->
+<div class="act" id="a1">
+<div class="ahd"><div class="an a1">1</div>
+<div><div class="anm">Input + noticing — "Trova i pronomi"</div><div class="asm">Comprensione orale · induttiva · ~15 min · A2</div></div></div>
+<p style="font-size:13px;margin-bottom:10px">La docente legge un aneddoto ad alta voce (oppure usa uno degli audio della sezione 🎧). Lo studente ascolta senza guardare nulla, poi identifica i pronomi, li classifica e spiega le scelte.</p>
+<div class="ex">
+<div style="font-size:11px;color:var(--muted);margin-bottom:4px">Aneddoto campione — da leggere ad alta voce:</div>
+<div class="it">"La settimana scorsa ho rivisto Giulia. Non <strong>la</strong> vedevo da sei mesi — <strong>mi</strong> è mancata tantissimo! <strong>Le</strong> ho portato un libro. <strong>L'ho</strong> scelto perché so che <strong>le</strong> piacciono i romanzi storici. <strong>Le</strong> è piaciuto moltissimo, credo. Il cameriere <strong>ci</strong> ha portato due caffè senza che <strong>li</strong> avessimo ordinati. Una volta lo faceva sempre."</div>
+<div class="en" style="margin-top:5px">Last week I saw Giulia. I hadn't seen her in 6 months — I missed her so much! I brought her a book. I chose it because she likes historical novels. She loved it. The waiter brought us two coffees without us ordering — he used to do it all the time.</div>
+</div>
+<div class="step"><div class="sd">1</div><div>Prima lettura: ascolto senza appunti. "Quanti pronomi hai sentito?"</div></div>
+<div class="step"><div class="sd">2</div><div>Seconda lettura con testo: sottolinea ogni pronome. Diretto o indiretto?</div></div>
+<div class="step"><div class="sd">3</div><div>"Qui <em>le ho portato</em> — perché il participio non si accorda?"</div></div>
+<div class="step"><div class="sd">★</div><div>Variante: usa <a href="#audio" style="color:var(--navy);font-weight:500">uno degli audio 🎧</a> — "Messaggi tra amiche" A2 è perfetto per questa attività.</div></div>
+</div>
+
+<!-- A2 -->
+<div class="act" id="a2">
+<div class="ahd"><div class="an a2">2</div>
+<div><div class="anm">Cloze + scrittura libera + discussione</div><div class="asm">Mista scritta/orale · ~20 min · A2–B1</div></div></div>
+<p style="font-size:13px;margin-bottom:10px">Tre fasi: testo con buchi (scritto), produzione libera (scritto), discussione (orale). Le tre fasi si alimentano a vicenda.</p>
+<div class="ph pha">
+<div class="phl">Fase A — ~8 min · scritto · cloze</div>
+<p style="font-size:13px;margin-bottom:8px">Lo studente riempie i buchi, poi legge il testo ad alta voce.</p>
+<div class="ct">"Ciao Sara! Ieri sono andata al mercato e ho visto quella giacca che cercavi — <span class="bl">___</span> ho comprata! Spero che <span class="bl">___</span> piaccia. Costa solo 35 euro, quindi <span class="bl">___</span> è bastata la paghetta. Ho chiamato anche Luca, ma non <span class="bl">___</span> ho trovato. <span class="bl">___</span> hai scritto tu? Comunque, <span class="bl">___</span> sembra una buona idea venire tutti. <span class="bl">___</span> siete mancate tanto! Fam<span class="bl">___</span> sapere se sabato siete libere."</div>
+<button class="sb2" onclick="document.getElementById('solt').classList.toggle('show');this.textContent=this.textContent.includes('Mostra')?'Nascondi':'Mostra soluzioni'">Mostra soluzioni</button>
+<div style="margin-top:8px;overflow-x:auto">
+<table id="solt" style="font-size:12px">
+<thead><tr><th>Buco</th><th>Risposta</th><th>Perché</th><th>English</th></tr></thead>
+<tbody>
+<tr><td>___ ho comprata</td><td class="h">La</td><td class="mu">Dir. — la giacca (f) → accordo</td><td class="en">I bought it</td></tr>
+<tr><td>___ piaccia</td><td class="h">ti</td><td class="mu">Indir. — piacere <em>a te</em></td><td class="en">I hope you like it</td></tr>
+<tr><td>___ è bastata</td><td class="h">mi</td><td class="mu">Indir. — bastare <em>a me</em>, come piacere</td><td class="en">My allowance was enough</td></tr>
+<tr><td>non ___ ho trovato</td><td class="h">lo</td><td class="mu">Dir. — Luca (m)</td><td class="en">I couldn't reach him</td></tr>
+<tr><td>___ hai scritto tu?</td><td class="h">Gli</td><td class="mu">Indir. — scrivere <em>a</em> Luca</td><td class="en">Did you write to him?</td></tr>
+<tr><td>___ sembra</td><td class="h">Mi</td><td class="mu">Indir. — sembrare <em>a me</em>, come piacere</td><td class="en">It seems to me</td></tr>
+<tr><td>___ siete mancate</td><td class="h">Mi</td><td class="mu">Indir. — mancare <em>a me</em> · accordo con sogg. plur. f.</td><td class="en">I missed you (girls)</td></tr>
+<tr><td>Fam___ sapere</td><td class="h">Fatemi</td><td class="mu">Imperativo + pronome dopo</td><td class="en">Let me know</td></tr>
+</tbody></table></div>
+</div>
+<div class="ph phb">
+<div class="phl">Fase B — ~7 min · scritto · produzione libera</div>
+<div class="ex"><div class="it">"Scrivi un messaggio a un amico/a. Racconta qualcosa di recente. Usa almeno: un pronome diretto, uno indiretto, <em>piacere</em> o un verbo simile al passato prossimo."</div></div>
+<div class="rule ra">La docente non aiuta durante la scrittura — vuole vedere la produzione spontanea.</div>
+</div>
+<div class="ph phc">
+<div class="phl">Fase C — ~5 min · orale · discussione</div>
+<div class="qc"><div class="q">"La persona a cui l'hai scritto — le hai già parlato? Come le è sembrata la cosa?"</div><div class="hi">Target: pronome indiretto + sembrare / piacere</div></div>
+<div class="qc"><div class="q">"Quella cosa che hai raccontato — l'hai già fatta altre volte? O è stata la prima volta?"</div><div class="hi">Target: pronome diretto con accordo + una volta / la prima volta</div></div>
+</div>
+</div>
+
+<!-- A3 -->
+<div class="act" id="a3">
+<div class="ahd"><div class="an a3">3</div>
+<div><div class="anm">Caccia all'errore — "Giusto o sbagliato?"</div><div class="asm">Riflessione metalinguistica · ~15 min · A2–B1</div></div></div>
+<p style="font-size:13px;margin-bottom:10px">8 frasi — alcune corrette, alcune con errori tipici. Lo studente decide, corregge e spiega. L'obiettivo è la spiegazione ragionata, non la velocità.</p>
+<div class="ex ko"><div class="it">1. "Ho telefonato a Maria. <strong>La</strong> ho telefonato ieri."</div><div class="en">✗ — telefonare <em>a</em> → indiretto → <strong>Le</strong> ho telefonato.</div></div>
+<div class="ex ok"><div class="it">2. "<strong>Gli</strong> devo scrivere." / "Devo scriver<strong>gli</strong>."</div><div class="en">✓ entrambe — modale, pronome prima o dopo.</div></div>
+<div class="ex ok"><div class="it">3. "Mi è piaciuta la cena — <strong>l'ho trovata</strong> deliziosa."</div><div class="en">✓ — diretto (f), participio concorda.</div></div>
+<div class="ex ko"><div class="it">4. "<strong>Le ho parlata</strong> ieri."</div><div class="en">✗ — indiretto → nessun accordo → <strong>Le ho parlato.</strong></div></div>
+<div class="ex ok"><div class="it">5. "Voglio <strong>vederla</strong> presto."</div><div class="en">✓ — pronome attaccato all'infinito.</div></div>
+<div class="ex ko"><div class="it">6. "Mi sono piaciute <strong>la mostra</strong>."</div><div class="en">✗ — la mostra è singolare → <strong>Mi è piaciuta la mostra.</strong></div></div>
+<div class="ex ok"><div class="it">7. "<strong>Ti</strong> posso aiutare? / Posso aiutar<strong>ti</strong>?"</div><div class="en">✓ entrambe — modale.</div></div>
+<div class="ex ok"><div class="it">8. "Una volta <strong>non mi piaceva</strong> il pesce. Adesso <strong>lo</strong> mangio volentieri."</div><div class="en">✓ — imperfetto per abitudine passata + pronome diretto.</div></div>
+<div class="step" style="margin-top:10px"><div class="sd">★</div><div>Variante: lo studente inventa 3 frasi (una corretta, due sbagliate) e la docente le trova. Si invertono i ruoli.</div></div>
+</div>
+
+<!-- A4 -->
+<div class="act" id="a4">
+<div class="ahd"><div class="an a4">4</div>
+<div><div class="anm">Monologo guidato — "La mia settimana ideale"</div><div class="asm">Produzione orale monologica · ~15 min · B1</div></div></div>
+<p style="font-size:13px;margin-bottom:10px">3 minuti di preparazione (solo parole chiave), poi 4–5 minuti di monologo libero. La docente non interrompe.</p>
+<div class="ex"><div class="it">"Descrivi la tua settimana ideale — posti, persone, cibo, attività. Usa almeno: <em>mi piacerebbe, mi servirebbe, mi mancherebbe, mi basterebbe, una volta tanto, ogni volta che</em>."</div><div class="en">Describe your ideal week using conditional forms of the lesson's verbs + frequency expressions.</div></div>
+<div class="step"><div class="sd">1</div><div>Preparazione: 3 min con lista di parole chiave.</div></div>
+<div class="step"><div class="sd">2</div><div>Monologo libero: la docente ascolta e prende nota di errori + frasi ben costruite.</div></div>
+<div class="step"><div class="sd">3</div><div>Feedback: 2 errori + 2 frasi riuscite — si ragiona su entrambi.</div></div>
+<div class="step"><div class="sd">4</div><div>La docente fa 2 domande di follow-up per continuare la conversazione.</div></div>
+</div>
+
+<!-- A5 -->
+<div class="act" id="a5">
+<div class="ahd"><div class="an a5">5</div>
+<div><div class="anm">Consolidamento digitale + compito a casa</div><div class="asm">Esercizi interattivi guidati · ~15 min + compito</div></div></div>
+<p style="font-size:13px;margin-bottom:10px">1–2 esercizi scelti in base agli errori emersi nelle attività precedenti. Ogni risposta si commenta ad alta voce.</p>
+<div style="display:flex;flex-direction:column;gap:7px;margin-bottom:12px">
+<div class="ex" style="padding:8px 12px"><strong style="font-size:12px">Difficoltà: diretto vs indiretto</strong>
+<div class="chips" style="margin-top:5px">
+<a class="chip ch1" href="https://www.impariamoitaliano.com/pronomi_diretti_e_indiretti.htm" target="_blank">impariamoitaliano.com</a>
+<a class="chip ch3" href="https://wordwall.net/it-it/community/italiano/pronomi-diretti-e-indiretti" target="_blank">Wordwall: pronomi</a>
+</div></div>
+<div class="ex" style="padding:8px 12px"><strong style="font-size:12px">Difficoltà: piacere e verbi simili</strong>
+<div class="chips" style="margin-top:5px">
+<a class="chip ch1" href="https://www.italianoinonda.net/e237" target="_blank">italianoinonda: piacere + simili</a>
+<a class="chip ch3" href="https://wordwall.net/it-it/community/pronomi/diretti-indiretti-combinati" target="_blank">Wordwall: piacere + indiretti</a>
+</div></div>
+<div class="ex" style="padding:8px 12px"><strong style="font-size:12px">Difficoltà: accordo participio</strong>
+<div class="chips" style="margin-top:5px">
+<a class="chip ch1" href="https://www.adgblog.it/2021/06/17/luso-del-verbo-piacere-al-passato-prossimo/" target="_blank">adgblog: piacere al passato</a>
+<a class="chip ch4" href="https://view.genially.com/600733528c059b0d156c014c/video-presentation-pronomi-diretti-e-indiretti" target="_blank">Genially: pronomi + piacere</a>
+</div></div>
+<div class="ex" style="padding:8px 12px"><strong style="font-size:12px">Difficoltà: posizione con modali</strong>
+<div class="chips" style="margin-top:5px">
+<a class="chip ch1" href="https://www.ellci.it/pronomi-diretti-indiretti-italiano-esercizi-per-stranieri/" target="_blank">ELLCI Milano</a>
+</div></div>
+</div>
+<div class="rule rb"><strong>Compito parlato a casa:</strong> Voice memo di 2–3 min. Racconta: qualcosa che ti è piaciuto di recente, qualcosa che non ti è bastato, qualcosa che ti manca. Usa il passato prossimo.<br><em style="font-size:12px">Record a voice note: something you liked, something wasn't enough, something you miss. Passato prossimo throughout.</em></div>
+</div>
+
+<!-- A6 — INTEGRATA -->
+<div class="act" id="a6" style="border:2px solid var(--teal)">
+<div class="ahd"><div class="an a6">★</div>
+<div><div class="anm" style="color:var(--teal)">Attività integrata — "Prima e adesso"</div>
+<div class="asm">Una volta · imperfetto vs passato prossimo · pronomi · ~20 min · A2–B1</div></div></div>
+<p style="font-size:13px;margin-bottom:10px">La docente fa domande che mettono in contrasto passato e presente. Lo studente risponde con almeno due frasi: una al passato e una al presente, usando <em>una volta / da bambino/a</em> con il tempo verbale corretto e i pronomi della lezione.</p>
+<div class="ph pha">
+<div class="phl">Domande campione</div>
+<div class="qc"><div class="q">"C'è qualcosa che una volta ti piaceva tantissimo e adesso non ti piace più?"</div><div class="hi">Target: <em>Una volta mi piaceva… adesso non mi piace più / non mi interessa più</em></div></div>
+<div class="qc"><div class="q">"Da bambino/a ti mancava sempre qualcosa? Ce l'hai adesso?"</div><div class="hi">Target: <em>Da bambino/a mi mancava… adesso mi basta</em></div></div>
+<div class="qc"><div class="q">"Una volta si faceva qualcosa in modo diverso nel tuo paese. Cosa ti sembra strano adesso rispetto a prima?"</div><div class="hi">Target: <em>Una volta si faceva così… adesso mi sembra normale/strano</em></div></div>
+<div class="qc"><div class="q">"Inventa l'inizio di una fiaba con 'c'era una volta'. Usa almeno due pronomi e un verbo come piacere."</div><div class="hi">Target: <em>C'era una volta… gli piaceva / le mancava / non gli bastava mai…</em></div></div>
+</div>
+<div class="ph phb">
+<div class="phl">Variante scritta — 5 min</div>
+<div class="ex"><div class="it">"Scrivi 4 frasi con <em>una volta</em>: 2 con imperfetto (abitudine), 2 con passato prossimo (evento unico). In ogni frase: almeno un pronome."</div></div>
+<div class="rule rt">L'errore più comune: passato prossimo dove ci vuole l'imperfetto.
+<div class="g2" style="margin-top:7px">
+<div class="ex ko"><div class="it">✗ Una volta <strong>ho mangiato</strong> la pasta ogni giorno.</div></div>
+<div class="ex ok"><div class="it">✓ Una volta <strong>mangiavo</strong> la pasta ogni giorno.</div></div>
+</div></div>
+</div>
+</div>
+
+<!-- RISORSE -->
+<section id="res">
+<div class="st"><span class="sg sb">Risorse</span>Esercizi &amp; link verificati</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:.04em">Esercizi interattivi — testo</div>
+<div class="chips">
+<a class="chip ch1" href="https://www.italianoinonda.net/e237" target="_blank">italianoinonda: piacere</a>
+<a class="chip ch1" href="https://www.impariamoitaliano.com/pronomi_diretti_e_indiretti.htm" target="_blank">impariamoitaliano.com</a>
+<a class="chip ch1" href="https://www.italianonline.it/pronomidirindir1.htm" target="_blank">italianonline.it</a>
+<a class="chip ch1" href="https://www.ellci.it/pronomi-diretti-indiretti-italiano-esercizi-per-stranieri/" target="_blank">ELLCI Milano</a>
+<a class="chip ch1" href="https://www.adgblog.it/2022/01/12/esercizi-anche-interattivi-sui-pronomi-indiretti-al-presente-e-al-passato-prossimo/" target="_blank">adgblog: indiretti</a>
+<a class="chip ch1" href="https://www.adgblog.it/2021/06/17/luso-del-verbo-piacere-al-passato-prossimo/" target="_blank">adgblog: piacere al passato</a>
+<a class="chip ch1" href="https://ilearnitalian.net/italian-advanced/piacere-and-similar-italian-verbs-how-use-italian-piacere-mancare-servire-interessare-bastare/" target="_blank">ilearnitalian.net</a>
+</div></div>
+<div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:.04em">Wordwall</div>
+<div class="chips">
+<a class="chip ch3" href="https://wordwall.net/it-it/community/italiano/pronomi-diretti-e-indiretti" target="_blank">pronomi diretti e indiretti</a>
+<a class="chip ch3" href="https://wordwall.net/it-it/community/italiano/pronomi-indiretti" target="_blank">pronomi indiretti</a>
+<a class="chip ch3" href="https://wordwall.net/en-gb/community/pronomi-diretti-e-indiretti" target="_blank">pronomi + passato prossimo</a>
+<a class="chip ch3" href="https://wordwall.net/it-it/community/pronomi/diretti-indiretti-combinati" target="_blank">piacere + indiretti</a>
+</div></div>
+<div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:.04em">Genially</div>
+<div class="chips">
+<a class="chip ch4" href="https://view.genially.com/600733528c059b0d156c014c/video-presentation-pronomi-diretti-e-indiretti" target="_blank">pronomi + piacere</a>
+<a class="chip ch4" href="https://view.genially.com/6614e25041492a0014cfc54c/interactive-content-italiano-l2-livello-a2" target="_blank">italiano L2 A2</a>
+</div></div>
+<div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:.04em">Audio — comprensione orale</div>
+<div class="chips">
+<a class="chip ch5" href="https://italianoperstranieri.loescher.it/materiale-didattico/comprensione-orale" target="_blank">Loescher: raccolta orale</a>
+<a class="chip ch5" href="https://italianoinlinea.com/prove-di-comprensione-di-ascolto/" target="_blank">italianoinlinea: A2–B1</a>
+<a class="chip ch5" href="https://oneworlditaliano.com/ascolto-italiano/" target="_blank">One World Italiano</a>
+<a class="chip ch5" href="https://lingua.com/it/italiano/ascolto/" target="_blank">lingua.com: 10 ascolti</a>
+<a class="chip ch5" href="https://ida.loescher.it/news/comprensione-orale-livello-a2-32918" target="_blank">Loescher IDA A2</a>
+</div></div>
+<div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:.04em">Loescher — materiali docenti</div>
+<div class="chips">
+<a class="chip ch1" href="https://italianoperstranieri.loescher.it/news/pronomi-diretti-e-indiretti-8043" target="_blank">pronomi A2</a>
+<a class="chip ch1" href="https://italianoperstranieri.loescher.it/news/pronomi-32167" target="_blank">pronomi B1</a>
+</div></div>
+</div>
+</section>
+
+</main>
+</div>
+
+<script>
+function sw(btn,id){
+  const p=btn.closest('.card-p');
+  p.querySelectorAll('.tc').forEach(t=>t.classList.remove('on'));
+  p.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  btn.classList.add('on');
+}
+const secs=document.querySelectorAll('section[id],.card-imp[id],.card-p[id],.card-v[id],.card-au[id],.act[id]');
+const lnks=document.querySelectorAll('aside a');
+const ob=new IntersectionObserver(en=>{
+  en.forEach(e=>{
+    if(e.isIntersecting){
+      lnks.forEach(l=>l.classList.remove('on'));
+      const a=document.querySelector(`aside a[href="#${e.target.id}"]`);
+      if(a)a.classList.add('on');
+    }
+  });
+},{rootMargin:'-20% 0px -70% 0px'});
+secs.forEach(s=>ob.observe(s));
+</script>
+</body>
+</html>
